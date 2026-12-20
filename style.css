@@ -1,0 +1,50 @@
+:root{--bg:#faf7f2;--card:#fff;--ink:#2a2420;--mute:#6f655c;--line:#e6ded3;--oak:#b5793c;--oak-d:#8a5724;--oak-l:#f3e4d0;--ok:#3d7a4f;--amber:#d9902f}
+@media (prefers-color-scheme:dark){:root{--bg:#17130f;--card:#211b16;--ink:#f1e9df;--mute:#a99d90;--line:#372e26;--oak:#d89a5b;--oak-d:#e8b27a;--oak-l:#33261a;--ok:#6cc08a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#3b2a1b,#6b4426);color:#fff;padding:48px 0 36px}
+.eyebrow{margin:0 0 6px;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#f0c89a}
+h1{margin:0 0 10px;font-size:clamp(30px,6vw,48px);line-height:1.1}
+.lead{max-width:680px;margin:0 0 24px;color:#f4e8da}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:22px}.stat span{font-size:13px;color:#f0d9bf}
+.tabs{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+.tabs button{flex:none;border:0;background:none;color:var(--mute);font:inherit;font-weight:600;padding:8px 14px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--oak);color:#fff}
+main{padding-top:24px;padding-bottom:32px}
+h2{font-size:26px;margin:0 0 6px}h3{margin:28px 0 8px;font-size:18px}
+.sub{color:var(--mute);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.scroll{overflow-x:auto}
+.progress{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.progress i{display:block;height:100%;background:var(--ok);width:0;transition:width .25s}
+.ptext{font-size:14px;color:var(--mute)}
+.group h3{display:flex;justify-content:space-between;align-items:baseline}
+.item,.step{display:flex;gap:12px;align-items:flex-start;padding:10px 6px;border-bottom:1px solid var(--line);cursor:pointer}
+.item:last-child,.step:last-child{border-bottom:0}
+.item input,.step input{margin-top:4px;width:20px;height:20px;accent-color:var(--ok);flex:none}
+.item .t{flex:1}.item .n{font-weight:600}.item .s{color:var(--mute);font-size:14px}
+.item .q{font-weight:700;color:var(--oak-d);white-space:nowrap}
+.done .n,.done.step .t{text-decoration:line-through;opacity:.55}
+.step .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--oak-l);color:var(--oak-d);font-weight:700;display:grid;place-items:center;font-size:14px}
+.step .t{flex:1}
+.callout{border-left:4px solid var(--amber);background:var(--oak-l);padding:12px 14px;border-radius:0 10px 10px 0;margin:14px 0}
+svg{max-width:100%;height:auto;display:block}
+.bp text{font-family:system-ui,sans-serif}
+.bp .part{cursor:pointer;transition:opacity .15s}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute);margin-top:10px}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
+#tip{min-height:24px;margin-top:8px;font-weight:600;color:var(--oak-d)}
+.foot{color:var(--mute);font-size:14px;padding-bottom:48px}
+.link{border:0;background:none;color:var(--oak-d);text-decoration:underline;cursor:pointer;font:inherit}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
+.kv:last-child{border:0}.kv span:first-child{color:var(--mute)}.kv span:last-child{text-align:right;font-weight:600}
+.pane[hidden]{display:none}
+@media print{.tabs,.hero .stats,#reset,footer{display:none}.pane[hidden]{display:block!important}body{background:#fff;color:#000}.card{break-inside:avoid}}
