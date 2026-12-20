@@ -65,6 +65,7 @@ const TABS=[
    <h3>Cut diagram</h3><div class="card">${cutDiagram()}</div>
    <h3>Cut list</h3><div class="card">${table(['Piece','Size','Qty','Cut from'],DATA.cuts)}</div>
    <h3>Marks to make after gluing</h3><p class="sub">t is the measured glued shelf thickness, about 1.45 in. Every dado is 1/4 in deep and t + 1/32 in tall.</p><div class="card">${table(['Glued part','Finished size','Positions to mark'],DATA.marks)}</div>`],
+ ['r3d','3D view',()=>`<h2>3D view</h2><p class="sub">Drag to orbit, scroll or use the sliders to zoom. Desk, rig and monitors are approximate, placed from your measurements. Needs WebGL.</p><div class="card"><div id="r3host" class="r3host"><p class="sub" id="r3load">Loading 3D view…</p></div></div>`],
  ['build','Build the parts',()=>`<h2>Build the parts</h2><p class="sub">Build and finish all eight glued parts (five uprights, three shelves) at the bench in this order: the notch width depends on upright thickness and the dado height depends on shelf thickness.</p><h3>Tools</h3><div class="card"><ul>${DATA.tools.map(x=>`<li>${x}</li>`).join('')}</ul></div><h3>Steps</h3>${steps('build',DATA.build)}`],
  ['install','Install',()=>`<h2>Install on the wall</h2><p class="sub">Mount the five uprights first, then slide each shelf in from the front, lowest to highest; a shelf's bottom sits at its top height minus t (about 1.45 in).</p>${steps('install',DATA.install)}`],
  ['led','LED lighting',()=>`<h2>LED lighting</h2><p class="sub">About 25 ft of 24 V strip in aluminum channels, fed from one 150 W driver, lights the underside of all three shelves.</p><div class="card">${kv(DATA.ledFacts)}</div>${steps('led',DATA.led)}<div class="callout">Use a UL-listed driver and keep all mains-voltage wiring outside the wall. If you want the wires hidden in the wall, hire an electrician.</div>`]
@@ -81,9 +82,12 @@ function show(id){
   tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===id));
   main.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!=='p-'+id);
   if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);
+  if(id==='r3d')load3d();
   window.scrollTo({top:0});
 }
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.id)});
+let r3done=false;
+function load3d(){if(r3done)return;r3done=true;import('./dist/render3d.min.js').then(m=>{const h=$('#r3host');h.innerHTML='';m.init(h)}).catch(()=>{$('#r3load').textContent='3D view could not start in this browser (WebGL is required).'})}
 show(location.hash.slice(1));
 
 /* ---------- progress ---------- */

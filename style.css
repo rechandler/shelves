@@ -48,3 +48,11 @@ svg{max-width:100%;height:auto;display:block}
 .kv:last-child{border:0}.kv span:first-child{color:var(--mute)}.kv span:last-child{text-align:right;font-weight:600}
 .pane[hidden]{display:none}
 @media print{.tabs,.hero .stats,#reset,footer{display:none}.pane[hidden]{display:block!important}body{background:#fff;color:#000}.card{break-inside:avoid}}
+
+.r3host{position:relative;border-radius:10px;overflow:hidden;background:#14110e}
+.r3host canvas{display:block;width:100%;touch-action:none;cursor:grab}
+.r3-ui{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px;background:var(--card);border-top:1px solid var(--line);font-size:13px}
+.r3-ui button{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 10px;border-radius:999px;font:inherit;cursor:pointer}
+.r3-ui button.on{background:var(--oak);border-color:var(--oak);color:#fff}
+.r3-ui label{display:flex;gap:6px;align-items:center;color:var(--mute)}
+.r3-ui input[type=range]{width:110px}
