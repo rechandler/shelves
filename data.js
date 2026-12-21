@@ -18,8 +18,7 @@ const DATA = {
     ]],
     ["Fasteners and glue", [
       ["Structural wood screws","1/4 in, 4 to 4-1/2 in long, star drive (18 needed)","25","Uprights to studs"],
-      ["Or: lag screws + washers","5/16 in, 4 to 4-1/2 in long, with 5/16 in flat washers (18 needed). Needs a 1/2 in socket","25 lags, 25 washers","Alternative to structural screws"],
-      ["Oak plugs or plug cutter","3/8 in for structural screws; 1 in for lag screws and washers","1 pack","Hiding screw heads"],
+      ["Oak plugs or plug cutter","3/8 in","1 pack","Hiding screw heads"],
       ["Cedar shims","Pack of thin wood shims","1 pack","Bowed drywall, leveling"],
       ["Wood glue","Titebond III, 16 oz","2","Laminating, dados"],
       ["Pocket-hole jig + screws (optional)","Jig for 1.5 in stock, about 10 screws, 3 to 3-1/2 in","1","Tying shelves to the wall"]
@@ -69,7 +68,7 @@ const DATA = {
     "Jigsaw, 3/4 in chisel and mallet for the shelf notches",
     "Router with 1/2 in straight bit and edge guide, or table saw with dado stack, for the dados",
     "Household iron and a block for edge banding; banding trimmer or sharp chisel",
-    "Drill or driver, 3/16 in bit, countersink or counterbore bit, star-drive bit (or a 1/2 in socket for lag screws)",
+    "Drill or driver, 3/16 in bit, countersink or counterbore bit, star-drive bit",
     "3/8 in plug cutter and flush-cut saw, if you make your own plugs",
     "Sanding blocks and a random orbit sander for the edges only",
     "Six or more 36 to 48 in clamps",
@@ -95,14 +94,14 @@ const DATA = {
   install: [
     "Find every stud with the stud finder and mark both edges and the center at several heights. Confirm centers with a thin nail or probe in a spot the shelves will hide. Scan for wires and pipes. If the studs are not at 16, 32, 64, 96 and 128 in, move the upright positions and shelf notch marks to the real stud centers before you cut anything.",
     "With a level or laser, mark the bottom of each upright (74 in for the two A uprights, 58 in for the three B uprights) and the bottom of each shelf (62 − t, 78 − t and 94 − t: about 60.55, 76.55 and 92.55 in).",
-    "Drill clearance holes through each upright, about 3 in from each end and evenly between: three holes in an A upright, four in a B upright. Use 3/16 in for 1/4 in structural screws, or 3/8 in for 5/16 in lag screws. Keep holes at least 1 in from a dado where you can. Counterbore each hole 1/2 in deep: 3/8 in wide for a plug over a structural screw, or about 1 in wide so a lag screw's washer sits flush (use a 1 in plug).",
-    "Start with the tallest upright at the 128 in stud. Hold it on its height mark, check plumb, and drill a pilot hole into the stud through each hole: 1/8 in for structural screws, 3/16 to 7/32 in for lag screws. Drive 4 to 4-1/2 in screws (not 6 in: the stud is only 3-1/2 in deep, and a longer screw comes out the back) until snug. Use a washer under each lag head. Do not overtighten; the face should sit flat to the wall, not crushed.",
+    "Drill 3/16 in clearance holes through each upright, about 3 in from each end and evenly between: three holes in an A upright, four in a B upright. Keep holes at least 1 in from a dado where you can. Counterbore each hole 1/2 in deep so a 3/8 in plug fits over the screw head.",
+    "Start with the tallest upright at the 128 in stud. Hold it on its height mark, check plumb, drill a 1/8 in pilot hole into the stud through each hole, and drive the 4 to 4-1/2 in structural screws (not 6 in: the stud is only 3-1/2 in deep, and a longer screw comes out the back) until snug. Do not overtighten; the face should sit flat to the wall, not crushed.",
     "Mount the other uprights the same way (96, 64, 32, then 16 in). After each one, lay a straightedge across the dados of neighboring uprights and check that they line up at the same height. If the drywall is bowed, slip a thin shim behind the upright at the screw before you tighten.",
     "Dry-slide each shelf in without glue first, from the front, with a helper. Each notch should slip over its upright, the tongues should enter the dados, and the shelf should push back until it touches the wall. If it binds at one upright, sand that notch, not the dado.",
     "Slide the shelf out, put a thin bead of wood glue on each bare dado floor and notch face, and slide it back in. Wipe off squeeze-out right away. Order: the 70 in lower shelf (top at 62 in, on uprights at 64, 96 and 128), then the 78 in shelf, then the 94 in shelf.",
     "Check each shelf with a level; adjust with a thin shim under the shelf at an upright if needed.",
     "Optional: tie a shelf to the wall at a stud that has no upright (48, 80 and 112 in for the upper shelves; 80 and 112 in for the lower shelf). Drill a pocket hole in the top face near the back edge, angled toward the back, and drive a 3 to 3-1/2 in pocket screw so it reaches at least 1 in into the stud. Test the geometry on a scrap against a stud first, and plug the pocket holes afterward.",
-    "Glue plugs (3/8 in, or 1 in over lag screw washers) over every screw head, trim flush with a flush-cut saw, sand, and touch up the finish.",
+    "Glue 3/8 in plugs over every screw head, trim flush with a flush-cut saw, sand, and touch up the finish.",
     "Wait 24 hours for the glue before loading the shelves, then add weight gradually."
   ],
   ledFacts: [
