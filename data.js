@@ -18,7 +18,7 @@ const DATA = {
     ]],
     ["Fasteners and glue", [
       ["Structural wood screws","1/4 in, 4 to 4-1/2 in long, star drive (18 needed)","25","Uprights to studs"],
-      ["Or: lag screws + washers","5/16 in, 4 to 4-1/2 in long, with 5/16 in flat washers (18 needed). Needs a 1/2 in socket","25 + 25","Alternative to structural screws"],
+      ["Or: lag screws + washers","5/16 in, 4 to 4-1/2 in long, with 5/16 in flat washers (18 needed). Needs a 1/2 in socket","25 lags, 25 washers","Alternative to structural screws"],
       ["Oak plugs or plug cutter","3/8 in for structural screws; 1 in for lag screws and washers","1 pack","Hiding screw heads"],
       ["Cedar shims","Pack of thin wood shims","1 pack","Bowed drywall, leveling"],
       ["Wood glue","Titebond III, 16 oz","2","Laminating, dados"],
