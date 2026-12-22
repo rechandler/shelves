@@ -39,7 +39,7 @@ export function init(host){
 
   /* shelving */
   const t=1.45;
-  const uprights=[[16,74],[32,74],[64,58],[96,58],[128,58]];
+  const uprights=[[32,74],[64,58],[96,58],[128,58]];
   uprights.forEach(([c,b])=>{box(t,107.5-b,3.5,c,(107.5+b)/2,1.75,woodMat)});
   const shelves=[[14,134,94],[14,134,78],[62,132,62]];
   const leds=[];

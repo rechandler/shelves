@@ -5,9 +5,10 @@ const DATA = {
     ["Material","3/4 in red oak plywood (about 0.73 in actual); two layers glued face to face, about 1.45 in thick"],
     ["Upper shelves (2)","120 in long, from 14 to 134 in; 7.25 in deep; tops at 78 and 94 in"],
     ["Lower shelf (1)","70 in long, from 62 to 132 in; 7.25 in deep; top at 62 in"],
-    ["Uprights (5)","About 1.45 in wide by 3.5 in deep; centers at 16, 32, 64, 96, 128 in"],
-    ["Upright A (2)","At 16 and 32 in: bottom 74 in, top 107.5 in, 33.5 in long"],
+    ["Uprights (4)","About 1.45 in wide by 3.5 in deep; centers at 32, 64, 96, 128 in"],
+    ["Upright A (1)","At 32 in: bottom 74 in, top 107.5 in, 33.5 in long"],
     ["Upright B (3)","At 64, 96 and 128 in: bottom 58 in, top 107.5 in, 49.5 in long"],
+    ["Left overhang","The upper shelves extend 18 in past the upright at 32 in (to 14 in). Keep that end to about 4 to 5 lb"],
     ["Shelf joint","1/4 in dado each side of the upright; shelf notched about 1 in wide by 3-9/16 in deep"],
     ["Visible edges","1-1/2 in oak edge banding"]
   ],
@@ -17,7 +18,7 @@ const DATA = {
       ["Oak edge banding","1-1/2 in wide, pre-glued, 25 ft roll (about 47 ft needed)","2","Shelf fronts and ends, upright fronts"]
     ]],
     ["Fasteners and glue", [
-      ["Structural wood screws","1/4 in × 6 in structural screws, star drive (or #10 × 5-1/2 to 6 in); 18 needed, add 5 spares","25","Uprights to studs"],
+      ["Structural wood screws","1/4 in × 6 in structural screws, star drive (or #10 × 5-1/2 to 6 in); 15 needed, add 5 spares","25","Uprights to studs"],
       ["Oak plugs or plug cutter","3/8 in","1 pack","Hiding screw heads"],
       ["Cedar shims","Pack of thin wood shims","1 pack","Bowed drywall, leveling"],
       ["Wood glue","Titebond III, 16 oz","2","Laminating, dados"],
@@ -52,13 +53,13 @@ const DATA = {
     ["Shelf layer, long","7.25 × 96 in","4","Strips A1 to A4"],
     ["Shelf layer, short","7.25 × 24 in","4","One each from A5 and A6, two from S7"],
     ["Lower shelf layer","7.25 × 70 in","2","One each from A5 and A6"],
-    ["Upright A piece","3.5 × 33.5 in","4","One each from U1 to U4"],
+    ["Upright A piece","3.5 × 33.5 in","2","One each from U1 and U2"],
     ["Upright B piece","3.5 × 49.5 in","6","One each from U1 to U6"]
   ],
   marks: [
-    ["Upright A (2)","About 1.45 × 3.5 × 33.5 in","Studs 16 and 32; bottom 74 in, top 107.5 in; dados start (4 − t) and (20 − t) up from the bottom"],
+    ["Upright A (1)","About 1.45 × 3.5 × 33.5 in","Stud 32; bottom 74 in, top 107.5 in; dados start (4 − t) and (20 − t) up from the bottom"],
     ["Upright B (3)","About 1.45 × 3.5 × 49.5 in","Studs 64, 96, 128; bottom 58 in, top 107.5 in; dados start (4 − t), (20 − t), (36 − t) up from the bottom"],
-    ["Upper shelf (2)","About 1.45 × 7.25 × 120 in","Notches centered 2, 18, 50, 82 and 114 in from the left end"],
+    ["Upper shelf (2)","About 1.45 × 7.25 × 120 in","Notches centered 18, 50, 82 and 114 in from the left end"],
     ["Lower shelf (1)","About 1.45 × 7.25 × 70 in","Notches centered 2, 34 and 66 in from the left end"]
   ],
   tools: [
@@ -81,7 +82,7 @@ const DATA = {
     "Cross-cut the strips into the pieces in the cut list. Cut the upright pieces 1/4 in long so you can trim them after gluing; cut the shelf pieces to the exact length.",
     "Glue the uprights first: two same-length pieces face to face, better faces outward, edges flush, clamped every 8 in. Leave 24 hours, then trim each to its finished length (33.5 in for A, 49.5 in for B).",
     "Measure the glued upright thickness; it should be near 1.45 in. The core left after the dados is that thickness minus 1/2 in, and each shelf notch is that core width plus 1/16 in, so about 1 in wide.",
-    "Mark the shelf notches on every shelf layer, 3-9/16 in deep and open at the back edge. Upper shelf notches are centered 2, 18, 50, 82 and 114 in from the left end; lower shelf notches 2, 34 and 66 in. Cut inside the lines with a jigsaw, pare to the line with a chisel, and use the first layer as a template for the others.",
+    "Mark the shelf notches on every shelf layer, 3-9/16 in deep and open at the back edge. Upper shelf notches are centered 18, 50, 82 and 114 in from the left end; lower shelf notches 2, 34 and 66 in. Cut inside the lines with a jigsaw, pare to the line with a chisel, and use the first layer as a template for the others.",
     "Glue the shelves. For each upper shelf, layer one (top) is a 96 in piece at the left end plus a 24 in piece at the right, so its seam falls at 110 in from the wall's left corner; layer two (bottom) is a 24 in piece at the left plus a 96 in piece at the right, so its seam falls at 38 in. No two seams line up, and the full-length piece in the other layer spans each one. Clamp across each seam with a scrap strip so the two pieces stay flush. The lower shelf is two 70 in layers with no seam. Line up the notches, spread glue over the whole face, clamp every 8 to 10 in, wipe off squeeze-out, and leave 24 hours.",
     "Measure the glued shelf thickness, called t (about 1.45 in). Each dado is 1/4 in deep and t + 1/32 in tall. Measured up from the bottom of the upright, a dado starts at 4 − t, 20 − t and 36 − t inches: about 2.55, 18.55 and 34.55 in. Upright A gets the first two; upright B gets all three.",
     "Test the dado setup on a scrap strip with a notched off-cut: it should slide in without slop. Then rout the dados on both side faces of every upright, in two light passes with a sharp bit and tape along the edges to limit chipping.",
@@ -92,15 +93,15 @@ const DATA = {
     "Test the stain on a scrap with a piece of banding on it, since banding can take stain differently. Apply conditioner, then stain, then two to three coats of wipe-on polyurethane, sanding lightly with 320 grit between coats. Let the last coat cure a day before moving the parts."
   ],
   install: [
-    "Find every stud with the stud finder and mark both edges and the center at several heights. Confirm centers with a thin nail or probe in a spot the shelves will hide. Scan for wires and pipes. If the studs are not at 16, 32, 64, 96 and 128 in, move the upright positions and shelf notch marks to the real stud centers before you cut anything.",
-    "With a level or laser, mark the bottom of each upright (74 in for the two A uprights, 58 in for the three B uprights) and the bottom of each shelf (62 − t, 78 − t and 94 − t: about 60.55, 76.55 and 92.55 in).",
-    "Drill 3/16 in clearance holes through each upright, in the front (narrow) edge, centered on its width. Measured up from the bottom end, put the holes at 8, 14 and 27 in on an A upright, and at 7, 14, 27 and 42 in on a B upright. These all sit at least 2-1/2 in clear of the dados (the dados start at 2.55, 18.55 and 34.55 in). Do not put a hole inside a dado: the core there is only about 1 in wide. Counterbore each hole 1/2 in deep so a 3/8 in plug fits over the screw head. A #10 head is about 3/8 in across, so test one on scrap; if it binds, widen the counterbore to 7/16 or 1/2 in and use matching plugs.",
+    "Find every stud with the stud finder and mark both edges and the center at several heights. Confirm centers with a thin nail or probe in a spot the shelves will hide. Scan for wires and pipes. If the studs are not at 32, 64, 96 and 128 in, move the upright positions and shelf notch marks to the real stud centers before you cut anything.",
+    "With a level or laser, mark the bottom of each upright (74 in for the A upright, 58 in for the three B uprights) and the bottom of each shelf (62 − t, 78 − t and 94 − t: about 60.55, 76.55 and 92.55 in).",
+    "Drill 3/16 in clearance holes through each upright, in the front (narrow) edge, centered on its width. Measured up from the bottom end, put the holes at 8, 14 and 27 in on the A upright, and at 7, 14, 27 and 42 in on a B upright. These all sit at least 2-1/2 in clear of the dados (the dados start at 2.55, 18.55 and 34.55 in). Do not put a hole inside a dado: the core there is only about 1 in wide. Counterbore each hole 1/2 in deep so a 3/8 in plug fits over the screw head. A #10 head is about 3/8 in across, so test one on scrap; if it binds, widen the counterbore to 7/16 or 1/2 in and use matching plugs.",
     "Start with the tallest upright at the 128 in stud. Hold it on its height mark, check plumb, drill a 1/8 in pilot hole into the stud through each hole, and drive the 6 in structural screws until snug. The screw passes through about 3 in of upright (after the counterbore) and 1/2 in of drywall, so a 6 in screw reaches about 2-1/2 in into the stud; shorter screws, such as 4 in, will not hold. Do not overtighten; the face should sit flat to the wall, not crushed.",
-    "Mount the other uprights the same way (96, 64, 32, then 16 in). After each one, lay a straightedge across the dados of neighboring uprights and check that they line up at the same height. If the drywall is bowed, slip a thin shim behind the upright at the screw before you tighten.",
+    "Mount the other uprights the same way (96, 64, then 32 in). After each one, lay a straightedge across the dados of neighboring uprights and check that they line up at the same height. If the drywall is bowed, slip a thin shim behind the upright at the screw before you tighten.",
     "Dry-slide each shelf in without glue first, from the front, with a helper. Each notch should slip over its upright, the tongues should enter the dados, and the shelf should push back until it touches the wall. If it binds at one upright, sand that notch, not the dado.",
     "Slide the shelf out, put a thin bead of wood glue on each bare dado floor and notch face, and slide it back in. Wipe off squeeze-out right away. Order: the 70 in lower shelf (top at 62 in, on uprights at 64, 96 and 128), then the 78 in shelf, then the 94 in shelf.",
     "Check each shelf with a level; adjust with a thin shim under the shelf at an upright if needed.",
-    "Optional: tie a shelf to the wall at a stud that has no upright (48, 80 and 112 in for the upper shelves; 80 and 112 in for the lower shelf). Drill a pocket hole in the top face near the back edge, angled toward the back, and drive a 3 to 3-1/2 in pocket screw so it reaches at least 1 in into the stud. Test the geometry on a scrap against a stud first, and plug the pocket holes afterward.",
+    "Optional: tie a shelf to the wall at a stud that has no upright (16, 48, 80 and 112 in for the upper shelves; 80 and 112 in for the lower shelf). The one at 16 in also steadies the left overhang. Drill a pocket hole in the top face near the back edge, angled toward the back, and drive a 3 to 3-1/2 in pocket screw so it reaches at least 1 in into the stud. Test the geometry on a scrap against a stud first, and plug the pocket holes afterward.",
     "Glue 3/8 in plugs over every screw head, trim flush with a flush-cut saw, sand, and touch up the finish.",
     "Wait 24 hours for the glue before loading the shelves, then add weight gradually."
   ],
@@ -132,6 +133,7 @@ const DATA = {
     "Plan on no more than about 10 lb per foot of shelf; put anything heavy directly over an upright, and keep the heaviest items on the lowest shelf.",
     "Each 120 in shelf weighs about 28 lb and the 70 in shelf about 16 lb. Lift them with a helper.",
     "When you stand the desk up, keep tall items away from the desk's right rear corner, since the lower shelf's left end sits just above it.",
+    "Keep the 18 in overhang at the left end of the upper shelves to light items, about 4 to 5 lb.",
     "Wear a dust mask and eye and ear protection when cutting and sanding oak plywood.",
     "Use a UL-listed driver and keep all mains-voltage wiring outside the wall. If you want wires hidden in the wall, hire an electrician."
   ]
