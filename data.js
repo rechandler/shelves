@@ -17,7 +17,7 @@ const DATA = {
       ["Oak edge banding","1-1/2 in wide, pre-glued, 25 ft roll (about 47 ft needed)","2","Shelf fronts and ends, upright fronts"]
     ]],
     ["Fasteners and glue", [
-      ["Structural wood screws","#10 × 4 in (or 1/4 in × 4 to 4-1/2 in), star drive (18 needed; add 5 spares)","25","Uprights to studs"],
+      ["Structural wood screws","1/4 in × 6 in structural screws, star drive (or #10 × 5-1/2 to 6 in); 18 needed, add 5 spares","25","Uprights to studs"],
       ["Oak plugs or plug cutter","3/8 in","1 pack","Hiding screw heads"],
       ["Cedar shims","Pack of thin wood shims","1 pack","Bowed drywall, leveling"],
       ["Wood glue","Titebond III, 16 oz","2","Laminating, dados"],
@@ -95,7 +95,7 @@ const DATA = {
     "Find every stud with the stud finder and mark both edges and the center at several heights. Confirm centers with a thin nail or probe in a spot the shelves will hide. Scan for wires and pipes. If the studs are not at 16, 32, 64, 96 and 128 in, move the upright positions and shelf notch marks to the real stud centers before you cut anything.",
     "With a level or laser, mark the bottom of each upright (74 in for the two A uprights, 58 in for the three B uprights) and the bottom of each shelf (62 − t, 78 − t and 94 − t: about 60.55, 76.55 and 92.55 in).",
     "Drill 3/16 in clearance holes through each upright, about 3 in from each end and evenly between: three holes in an A upright, four in a B upright. Keep holes at least 1 in from a dado where you can. Counterbore each hole 1/2 in deep so a 3/8 in plug fits over the screw head. A #10 head is about 3/8 in across, so test one on scrap; if it binds, widen the counterbore to 7/16 or 1/2 in and use matching plugs.",
-    "Start with the tallest upright at the 128 in stud. Hold it on its height mark, check plumb, drill a 1/8 in pilot hole into the stud through each hole, and drive the #10 × 4 in structural screws (not 6 in: the stud is only 3-1/2 in deep, and a longer screw comes out the back) until snug. Do not overtighten; the face should sit flat to the wall, not crushed.",
+    "Start with the tallest upright at the 128 in stud. Hold it on its height mark, check plumb, drill a 1/8 in pilot hole into the stud through each hole, and drive the 6 in structural screws until snug. The screw passes through about 3 in of upright (after the counterbore) and 1/2 in of drywall, so a 6 in screw reaches about 2-1/2 in into the stud; shorter screws, such as 4 in, will not hold. Do not overtighten; the face should sit flat to the wall, not crushed.",
     "Mount the other uprights the same way (96, 64, 32, then 16 in). After each one, lay a straightedge across the dados of neighboring uprights and check that they line up at the same height. If the drywall is bowed, slip a thin shim behind the upright at the screw before you tighten.",
     "Dry-slide each shelf in without glue first, from the front, with a helper. Each notch should slip over its upright, the tongues should enter the dados, and the shelf should push back until it touches the wall. If it binds at one upright, sand that notch, not the dado.",
     "Slide the shelf out, put a thin bead of wood glue on each bare dado floor and notch face, and slide it back in. Wipe off squeeze-out right away. Order: the 70 in lower shelf (top at 62 in, on uprights at 64, 96 and 128), then the 78 in shelf, then the 94 in shelf.",
