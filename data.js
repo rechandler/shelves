@@ -2,7 +2,7 @@ const DATA = {
   dims: [
     ["Wall","138 in wide, 108 in (9 ft) ceiling"],
     ["Studs (verify)","16 in on center; 16, 32, 48 … 128 in from the left corner"],
-    ["Material","3/4 in red oak plywood (about 0.73 in actual); two layers glued face to face, about 1.45 in thick"],
+    ["Material","3/4 in birch plywood (measure the real thickness, about 0.7 in); two layers glued face to face, about 1.45 in thick"],
     ["Upper shelves (2)","120 in long, from 14 to 134 in; 7.25 in deep; tops at 78 and 94 in"],
     ["Lower shelf (1)","70 in long, from 62 to 132 in; 7.25 in deep; top at 62 in"],
     ["Uprights (4)","About 1.45 in wide by 3.5 in deep; centers at 32, 64, 96, 128 in"],
@@ -10,24 +10,25 @@ const DATA = {
     ["Upright B (3)","At 64, 96 and 128 in: bottom 58 in, top 107.5 in, 49.5 in long"],
     ["Left overhang","The upper shelves extend 18 in past the upright at 32 in (to 14 in). Keep that end to about 4 to 5 lb"],
     ["Shelf joint","1/4 in dado each side of the upright; shelf notched about 1 in wide by 3-9/16 in deep"],
-    ["Visible edges","1-1/2 in oak edge banding"]
+    ["Visible edges","1-1/2 in birch edge banding"]
   ],
   shopping: [
     ["Wood", [
-      ["Red oak plywood","3/4 in, 4×8 ft sheet, best faces on both sides","2","All shelf and upright layers"],
-      ["Oak edge banding","1-1/2 in wide, pre-glued, 25 ft roll (about 47 ft needed)","2","Shelf fronts and ends, upright fronts"]
+      ["Birch plywood","3/4 in, 4×8 ft sheet, best faces on both sides","2","All shelf and upright layers"],
+      ["Birch edge banding","2 in wide so it covers the 1.45 in edge, pre-glued, 25 ft roll (about 47 ft needed)","2","Shelf fronts and ends, upright fronts"]
     ]],
     ["Fasteners and glue", [
       ["Structural wood screws","1/4 in × 6 in structural screws, star drive (or #10 × 5-1/2 to 6 in); 15 needed, add 5 spares","25","Uprights to studs"],
-      ["Oak plugs or plug cutter","3/8 in","1 pack","Hiding screw heads"],
+      ["Birch plugs or plug cutter","3/8 in","1 pack","Hiding screw heads"],
       ["Cedar shims","Pack of thin wood shims","1 pack","Bowed drywall, leveling"],
       ["Wood glue","Titebond III, 16 oz","2","Laminating, dados"],
       ["Pocket-hole jig + screws (optional)","Jig for 1.5 in stock, about 10 screws, 3 to 3-1/2 in","1","Tying shelves to the wall"]
     ]],
     ["Finish", [
-      ["Sandpaper","150, 180 and 320 grit","1 pack each","Sanding"],
-      ["Wood conditioner and stain","Dark walnut or similar, 1 qt each","1 each","Finish"],
-      ["Wipe-on polyurethane","Satin, 1 qt","1","Finish"],
+      ["Sandpaper","80 to 120, 150, 180, 220 and 320 grit","1 pack each","Sanding"],
+      ["Pre-stain wood conditioner","Oil-based if you use an oil or gel stain, 1 pt","1","Birch blotches without it; always on the edges"],
+      ["Light gel stain (optional)","Skip it for a natural look","1 qt","Only if you want a tint"],
+      ["Clear polyurethane","Water-based, satin, wipe-on or brush-on, 1 qt","1","Keeps birch pale; 3 thin coats"],
       ["Painter's tape","1 in","2 rolls","Cut lines, dado edges, masking"],
       ["Rags, gloves, foam brushes","Lint-free rags, nitrile gloves","1 pack each","Applying stain and poly"]
     ]],
@@ -82,15 +83,15 @@ const DATA = {
     "Cross-cut the strips into the pieces in the cut list. Cut the upright pieces 1/4 in long so you can trim them after gluing; cut the shelf pieces to the exact length.",
     "Glue the uprights first: two same-length pieces face to face, better faces outward, edges flush, clamped every 8 in. Leave 24 hours, then trim each to its finished length (33.5 in for A, 49.5 in for B).",
     "Measure the glued upright thickness; it should be near 1.45 in. The core left after the dados is that thickness minus 1/2 in, and each shelf notch is that core width plus 1/16 in, so about 1 in wide.",
-    "Mark the shelf notches on every shelf layer, 3-9/16 in deep and open at the back edge. Upper shelf notches are centered 18, 50, 82 and 114 in from the left end; lower shelf notches 2, 34 and 66 in. Cut inside the lines with a jigsaw, pare to the line with a chisel, and use the first layer as a template for the others.",
+    "Mark the shelf notches on every shelf layer, 3-9/16 in deep and open at the back edge. Upper shelf notches are centered 18, 50, 82 and 114 in from the left end; lower shelf notches 2, 34 and 66 in. Cut inside the lines with a jigsaw, pare to the line with a chisel, and use the first layer as a template for the others. If the layers are already glued, cut through both at once the same way.",
     "Glue the shelves. For each upper shelf, layer one (top) is a 96 in piece at the left end plus a 24 in piece at the right, so its seam falls at 110 in from the wall's left corner; layer two (bottom) is a 24 in piece at the left plus a 96 in piece at the right, so its seam falls at 38 in. No two seams line up, and the full-length piece in the other layer spans each one. Clamp across each seam with a scrap strip so the two pieces stay flush. The lower shelf is two 70 in layers with no seam. Line up the notches, spread glue over the whole face, clamp every 8 to 10 in, wipe off squeeze-out, and leave 24 hours.",
     "Measure the glued shelf thickness, called t (about 1.45 in). Each dado is 1/4 in deep and t + 1/32 in tall. Measured up from the bottom of the upright, a dado starts at 4 − t, 20 − t and 36 − t inches: about 2.55, 18.55 and 34.55 in. Upright A gets the first two; upright B gets all three.",
     "Test the dado setup on a scrap strip with a notched off-cut: it should slide in without slop. Then rout the dados on both side faces of every upright, in two light passes with a sharp bit and tape along the edges to limit chipping.",
     "Dry-fit one shelf end on one upright. If the shelf binds, widen the notch a hair; do not cut the dado deeper.",
-    "Sand by hand with a block at 150 to 180 grit. The face veneer is only about 1/40 in thick, so avoid coarse grits and power sanders on the faces.",
+    "Flush the glued edges first: with a microplane or a sanding block (80 to 120 grit) until you cannot feel a step between the layers. Edge banding is very thin and will not hide one. Then sand by hand with a block at 150 to 180 grit. The face veneer is only about 1/40 in thick, so avoid coarse grits and power sanders on the faces. An orbital sander is fine on the edges if the pad stays flat; finish with a hand block.",
     "Apply the edge banding: iron it on at a cotton setting, press with a block until it cools, trim the overhang with a chisel or trimmer, and sand flush by hand. Band the shelf fronts and ends and the upright fronts; leave notch edges and dado faces bare.",
     "Mask each dado floor and notch face with painter's tape so those surfaces stay bare for glue.",
-    "Test the stain on a scrap with a piece of banding on it, since banding can take stain differently. Apply conditioner, then stain, then two to three coats of wipe-on polyurethane, sanding lightly with 320 grit between coats. Let the last coat cure a day before moving the parts."
+    "Test your whole finish on a scrap of birch plywood with a glued edge and a piece of banding. Birch blotches, so brush on the pre-stain conditioner (faces and edges), wait 5 to 15 minutes, wipe off the excess, and stain within 2 hours if you are staining. A light gel stain is the most forgiving; for a natural look skip the stain. Then apply two to three thin coats of clear water-based polyurethane, sanding lightly with 320 grit between coats, and let the last coat cure a day before moving the parts."
   ],
   install: [
     "Find every stud with the stud finder and mark both edges and the center at several heights. Confirm centers with a thin nail or probe in a spot the shelves will hide. Scan for wires and pipes. If the studs are not at 32, 64, 96 and 128 in, move the upright positions and shelf notch marks to the real stud centers before you cut anything.",
@@ -134,7 +135,7 @@ const DATA = {
     "Each 120 in shelf weighs about 28 lb and the 70 in shelf about 16 lb. Lift them with a helper.",
     "When you stand the desk up, keep tall items away from the desk's right rear corner, since the lower shelf's left end sits just above it.",
     "Keep the 18 in overhang at the left end of the upper shelves to light items, about 4 to 5 lb.",
-    "Wear a dust mask and eye and ear protection when cutting and sanding oak plywood.",
+    "Wear a dust mask and eye and ear protection when cutting and sanding birch plywood.",
     "Use a UL-listed driver and keep all mains-voltage wiring outside the wall. If you want wires hidden in the wall, hire an electrician."
   ]
 };

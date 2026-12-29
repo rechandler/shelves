@@ -52,7 +52,7 @@ function cutDiagram(){
 const table=(head,rows)=>`<div class="scroll"><table><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const kv=r=>r.map(([a,b])=>`<div class="kv"><span>${a}</span><span>${b}</span></div>`).join('');
 const prog=id=>`<div class="ptext" id="pt-${id}"></div><div class="progress"><i id="pb-${id}"></i></div>`;
-const steps=(id,list)=>`${prog(id)}<div class="card">${list.map((t,i)=>`<label class="step" data-k="${id}-${i}"><input type="checkbox" data-k="${id}-${i}"><span class="num">${i+1}</span><span class="t">${t}</span></label>`).join('')}</div>`;
+const steps=(id,list)=>`${prog(id)}<div class="card">${list.map((t,i)=>`<label class="step" data-k="${id}-${i}"><input type="checkbox" data-k="${id}-${i}"><span class="num">${i+1}</span><span class="t">${t}</span></label>${(VIS[id]&&VIS[id][i])?`<div class="vis">${VIS[id][i]}</div>`:''}`).join('')}</div>`;
 const checks=(id,list)=>`${prog(id)}<div class="card">${list.map((t,i)=>`<label class="step" data-k="${id}-${i}"><input type="checkbox" data-k="${id}-${i}"><span class="t">${t}</span></label>`).join('')}</div>`;
 
 const TABS=[
@@ -105,7 +105,7 @@ function refresh(){
   document.querySelectorAll('input[data-k]').forEach(b=>b.closest('label').classList.toggle('done',b.checked));
   const sum=g=>[...document.querySelectorAll(`input[data-k^="${g}-"]`)];
   const done=['shop','build','install'].map(g=>sum(g).filter(b=>b.checked).length+'/'+sum(g).length);
-  $('#stats').innerHTML=[['2','sheets of 3/4 in oak plywood'],['4','uprights on studs'],['3','shelves, 120 / 120 / 70 in'],[done[0],'items bought'],[done[1],'build steps'],[done[2],'install steps']].map(([a,b])=>`<div class="stat"><b>${a}</b><span>${b}</span></div>`).join('');
+  $('#stats').innerHTML=[['2','sheets of 3/4 in birch plywood'],['4','uprights on studs'],['3','shelves, 120 / 120 / 70 in'],[done[0],'items bought'],[done[1],'build steps'],[done[2],'install steps']].map(([a,b])=>`<div class="stat"><b>${a}</b><span>${b}</span></div>`).join('');
 }
 document.querySelectorAll('input[data-k]').forEach(b=>{b.checked=!!state[b.dataset.k]});
 main.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;state[k]=e.target.checked;store.set(state);refresh()});
